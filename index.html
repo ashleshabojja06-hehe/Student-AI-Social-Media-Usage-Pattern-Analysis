@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Usage Analysis</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #dbeafe;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        .card h3 {
+            color: #64748b;
+            font-size: 15px;
+        }
+
+        .card h2 {
+            margin-top: 15px;
+            color: #2563eb;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        .section h2 {
+            margin-bottom: 20px;
+        }
+
+        .chart {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Student AI & Social Media Usage Analysis</h1>
+    <p>Machine Learning Based Student Usage Pattern Analysis</p>
+</header>
+
+<div class="container">
+
+    <h2>Dashboard Overview</h2>
+    <br>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Machine Learning Algorithm</h3>
+            <h2>K-Means</h2>
+        </div>
+
+        <div class="card">
+            <h3>Learning Type</h3>
+            <h2>Unsupervised</h2>
+        </div>
+
+        <div class="card">
+            <h3>Number of Clusters</h3>
+            <h2>3</h2>
+        </div>
+
+        <div class="card">
+            <h3>Features Used</h3>
+            <h2>2</h2>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Project Description</h2>
+        <p>
+            This project analyzes student AI tool usage and
+            social media usage patterns using machine learning.
+            K-Means clustering groups students based on similarities
+            in their daily usage hours.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Usage Pattern Visualization</h2>
+        <div class="chart">
+            <canvas id="usageChart"></canvas>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Technologies Used</h2>
+        <p>
+            Python | Pandas | NumPy | Scikit-learn |
+            Matplotlib | Streamlit | Machine Learning
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Student AI & Social Media Usage Analysis</p>
+    <p>Machine Learning Project | Python</p>
+</footer>
+
+<script>
+    const ctx = document.getElementById('usageChart');
+
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: [
+                'Social Media Usage',
+                'AI Tool Usage'
+            ],
+            datasets: [{
+                label: 'Illustrative average hours',
+                data: [3.5, 2.2],
+                backgroundColor: [
+                    '#2563eb',
+                    '#16a34a'
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    title: {
+                        display: true,
+                        text: 'Hours per day'
+                    }
+                }
+            }
+        }
+    });
+</script>
+
+</body>
+</html>
