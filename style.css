@@ -1,0 +1,177 @@
+
+/* ==============================
+   GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* ==============================
+   HEADER
+================================= */
+
+header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    margin-top: 12px;
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+/* ==============================
+   MAIN CONTAINER
+================================= */
+
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.container > h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+/* ==============================
+   DASHBOARD CARDS
+================================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #2563eb;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.12);
+}
+
+.card h3 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card h2 {
+    margin-top: 12px;
+    font-size: 24px;
+    color: #2563eb;
+}
+
+/* ==============================
+   CONTENT SECTIONS
+================================= */
+
+.section {
+    background: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    color: #172554;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.section p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   CHART
+================================= */
+
+.chart {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px;
+    color: #dbeafe;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 20px;
+    }
+}
