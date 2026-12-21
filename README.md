@@ -139,7 +139,7 @@ This project is intended for educational and exploratory data analysis purposes.
 
 ## Author
 
-Your Name
+Ashlesha
 
 Computer Science Engineering Student
 
